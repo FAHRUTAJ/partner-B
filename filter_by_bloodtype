@@ -1,0 +1,11 @@
+def filter_by_blood_type(patients):
+    blood = input("Enter blood type: ").upper()
+
+    results = [p for p in patients if p['blood_type'] == blood]
+
+    if not results:
+        print(f"No patients with blood type {blood} found.")
+        return
+
+    for p in results:
+        print(p)
